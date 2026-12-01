@@ -1,3 +1,2 @@
 *.dict.yaml -text
-dicts/legal/legal.dict.yaml filter=lfs diff=lfs merge=lfs -text
 models/legal/*.bin filter=lfs diff=lfs merge=lfs -text
