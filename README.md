@@ -10,7 +10,7 @@
 
 ## 适配
 
-- **老实输入法**：设置 → 词库 → 追加词库，先添加通用基础，再按需添加 `通用增强词汇.dict.yaml`；法律、医疗场景分别追加 `legal.dict.yaml`、`medical.dict.yaml`。支持 `tsv`、`txt` 等格式批量追加词条，也可使用老实提供的 AI 提示词生成词库，按需扩展个人词表。
+- **老实输入法**：设置 → 词库 → 追加词库，先添加通用基础，再按需添加 `enhance.dict.yaml`；法律、医疗场景分别追加 `legal.dict.yaml`、`medical.dict.yaml`。支持 `tsv`、`txt` 等格式批量追加词条，也可使用老实提供的 AI 提示词生成词库，按需扩展个人词表。
 - **RIME**：将 `.dict.yaml` 放入用户目录，在方案 `translator` 的 `import_tables` 中按“通用基础 → 通用增强 → 领域包”的顺序引用。
 
 ## 细分领域
